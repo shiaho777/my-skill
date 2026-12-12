@@ -1,8 +1,38 @@
 # My Skill
 
-[简体中文](README.zh-CN.md)
+Four skills for coding agents to scope a first release, review a PR, commit staged changes, and sync a fork.
 
-A collection of the personal agent skills I keep in `~/.agents/skills`. Read the files to see how I break down common development tasks, or install the skills you find useful.
+[![Last commit](https://img.shields.io/github/last-commit/shiaho777/my-skill)](https://github.com/shiaho777/my-skill/commits/main/)
+
+English · [简体中文](README.zh-CN.md) · [Examples](#examples) · [Manual install](#install-one-skill)
+
+[![Read-only Git example. Local main is two commits behind origin/main and can fast-forward.](docs/upstream-sync.png)](#quick-start)
+
+- **Plan a release** with a shortlist of features to test first.
+- **Review a PR** for unresolved feedback and failing checks.
+- **Control Git changes** by specifying where your agent should stop.
+
+## Quick start
+
+In a Git repository with a tracking branch, use Node.js and `npx` to install one skill for a compatible coding agent.
+
+```sh
+npx skills add shiaho777/my-skill --skill upstream-sync
+```
+
+Open a new agent session in the repo and ask:
+
+> Use upstream-sync to compare my branch with its local tracking ref. How far ahead or behind am I? Can I fast-forward? Don't fetch, merge, or push.
+
+Expect two commit counts and a recommendation based on the last fetch. In the example above, the local branch has no unique commits and can fast-forward by two.
+
+## Why use these skills?
+
+A request like “sync my fork” leaves the target branch and permission to push unclear. The upstream-sync skill checks which branch you mean and treats pushing as a separate decision.
+
+## Examples
+
+Read the instructions directly or install just the skills you need. The skill files are written in Chinese.
 
 | Skill | What it helps with | Example prompt |
 |---|---|---|
