@@ -2,10 +2,11 @@
 
 [English](README.md)
 
-这里收录我平时放在 `~/.agents/skills` 里用的一些 Skill。你可以直接读里面的说明，看看我怎么把常见开发任务交给 AI，也可以挑有用的装到自己的工具里。
+这里收录了我平时做项目用的一些 Skill。你可以直接读里面的说明，看看我怎么把常见开发任务交给 AI，也可以挑有用的装到自己的工具里。
 
 | Skill | 适用场景 | 可以这样问 |
 |---|---|---|
+| [app-demo-video](skills/app-demo-video/SKILL.md) | 用真实录屏制作产品发布短片和操作教程。 | 「把这段录屏剪成 30 秒的演示，展示怎么导出项目。」 |
 | [issue-pr-ci-delivery](skills/issue-pr-ci-delivery/SKILL.md) | 在 GitHub 上提交、推送或跟进 PR，做到你要求的阶段。 | 「只提交目前暂存的改动，提交留在本地。」 |
 | [product](skills/product/SKILL.md) | 验证开源产品选题，或深化已有产品：产品判断、现代 UI、工程契约、文档与发布准备。 | 「帮我判断这个开源应用想法值不值得做，首版需要做到什么程度？」 |
 | [repo-maintenance](skills/repo-maintenance/SKILL.md) | 找值得做的开源贡献，复现并修复，提交上游 PR，并跟进评审与 CI。 | 「帮我检查这个 PR 能不能发，列出还有哪些地方卡着。」 |

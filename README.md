@@ -2,10 +2,11 @@
 
 [简体中文](README.zh-CN.md)
 
-A collection of the personal agent skills I keep in `~/.agents/skills`. Read the files to see how I break down common development tasks, or install the skills you find useful.
+A collection of the agent skills I use in my own projects. Read the files to see how I break down common development tasks, or install the skills you find useful.
 
 | Skill | What it helps with | Example prompt |
 |---|---|---|
+| [app-demo-video](skills/app-demo-video/SKILL.md) | Turn real screen recordings into launch videos and step-by-step tutorials. | “Cut this recording into a 30-second demo that shows how to export a project.” |
 | [issue-pr-ci-delivery](skills/issue-pr-ci-delivery/SKILL.md) | Commit, push, or follow a GitHub PR to the requested point. | “Commit just the staged changes. Keep the commit local.” |
 | [product](skills/product/SKILL.md) | Evaluate an open-source idea or deepen an existing product: product judgment, modern UI, engineering contracts, docs, and release readiness. | “Help me evaluate this open-source app idea and figure out what the first release needs.” |
 | [repo-maintenance](skills/repo-maintenance/SKILL.md) | Find work worth contributing, reproduce and fix it, submit an upstream PR, and follow it through review and CI. | “Check whether my PR is ready to send and tell me what still blocks it.” |

@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Demo Video"
+  short_description: "Create launch films and walkthroughs with real UI and sound"
+  default_prompt: "Use $app-demo-video to create a product film from this app’s actual workflow."
